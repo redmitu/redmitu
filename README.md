@@ -65,8 +65,6 @@
 |---|---|:---:|
 | [flow2api](https://github.com/redmitu/flow2api) | Fork / API experiment | 📦 Archived |
 | [kattmio](https://github.com/redmitu/kattmio) | Personal info page | 📦 Archived |
-| [Disky](https://github.com/redmitu/Disky) | Windows USB installer idea for Linux | 📦 Archived |
-| [Bugger](https://github.com/redmitu/Bugger) | ADB/Fastboot GUI idea (README only) | 📦 Archived |
 
 </details>
 
