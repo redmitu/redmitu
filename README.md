@@ -1,5 +1,7 @@
 <div align="center">
 
+![RedMitu banner](assets/banner.png)
+
 # Tim (RedMitu)
 
 **I build low-level things from scratch — operating systems, kernels, and weird little tools.**
