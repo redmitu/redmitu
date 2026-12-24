@@ -51,26 +51,26 @@
 |---|---|:---:|
 | **[RubookOS](https://github.com/redmitu/RubookOS)** | From-scratch OS (i386 → x86_64), Ruby & Book themed | 🟢 Active |
 | **[redmitugram-android](https://github.com/redmitu/redmitugram-android)** | Telegram Android fork with multi-server/self-hosted MTProto support | 🟡 Recent |
-| **[android_device_samsung_m12](https://github.com/redmitu/android_device_samsung_m12)** | Samsung M12 device tree / TWRP experiments | 🟡 Recent |
-| **[hamtigram-desktop](https://github.com/redmitu/hamtigram-desktop)** | Open desktop client for HamtiGram (Windows/Linux) | 🟠 Paused |
-| **[nordlydev.github.io](https://github.com/redmitu/nordlydev.github.io)** | Website project | 🟠 Paused |
-| **[linux-fogorow](https://github.com/redmitu/linux-fogorow)** | Custom Linux kernel tree experiment (fogorow) | 🟠 Paused |
-| **[VisionGas](https://github.com/redmitu/VisionGas)** | openSUSE-inspired creative desktop editor concept prototype | ⚪ Prototype |
-| **[TileForge](https://github.com/redmitu/TileForge)** | “Metro” tile/app builder prototype | ⚪ Prototype |
+| **[android_device_samsung_m12](https://github.com/redmitu/android_device_samsung_m12)** | Samsung M12 device tree / TWRP experiments | 📦 Archived |
+| **[hamtigram-desktop](https://github.com/redmitu/hamtigram-desktop)** | Open desktop client for HamtiGram (Windows/Linux) | 📦 Archived |
+| **[nordlydev.github.io](https://github.com/redmitu/nordlydev.github.io)** | Website project | 📦 Archived |
+| **[linux-fogorow](https://github.com/redmitu/linux-fogorow)** | Custom Linux kernel tree experiment (fogorow) | 📦 Archived |
+| **[VisionGas](https://github.com/redmitu/VisionGas)** | openSUSE-inspired creative desktop editor concept prototype | 📦 Archived |
+| **[TileForge](https://github.com/redmitu/TileForge)** | “Metro” tile/app builder prototype | 📦 Archived |
 
 <details>
 <summary><b>More experiments / older repos</b></summary>
 
 | Repo | Note | Status |
 |---|---|:---:|
-| [flow2api](https://github.com/redmitu/flow2api) | Fork / API experiment | ⚪ Fork |
-| [kattmio](https://github.com/redmitu/kattmio) | Personal info page | ⚪ Small |
-| [Disky](https://github.com/redmitu/Disky) | Windows USB installer idea for Linux | 🔴 Stalled |
-| [Bugger](https://github.com/redmitu/Bugger) | ADB/Fastboot GUI idea (README only) | 🔴 Stalled |
+| [flow2api](https://github.com/redmitu/flow2api) | Fork / API experiment | 📦 Archived |
+| [kattmio](https://github.com/redmitu/kattmio) | Personal info page | 📦 Archived |
+| [Disky](https://github.com/redmitu/Disky) | Windows USB installer idea for Linux | 📦 Archived |
+| [Bugger](https://github.com/redmitu/Bugger) | ADB/Fastboot GUI idea (README only) | 📦 Archived |
 
 </details>
 
-> 🟢 active development · 🟡 recent activity · 🟠 paused but real · ⚪ prototype/fork/small · 🔴 stalled idea
+> 🟢 active development · 🟡 recent activity · 📦 archived (paused/parked/prototype)
 
 ---
 
