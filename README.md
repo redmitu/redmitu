@@ -4,36 +4,37 @@
 
 # Tim (RedMitu)
 
-**I build low-level things from scratch — operating systems, kernels, and weird little tools.**
+**Low-level systems builder. I make operating systems, kernels, and small tools from scratch.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-redmitu-181717?style=for-the-badge&logo=github)](https://github.com/redmitu)
-[![RubookOS](https://img.shields.io/badge/Building-RubookOS_0.1.5-EE2D5F?style=for-the-badge)](https://github.com/redmitu/RubookOS)
+[![RubookOS](https://img.shields.io/badge/Main_Project-RubookOS-EE2D5F?style=for-the-badge)](https://github.com/redmitu/RubookOS)
 [![Wiki](https://img.shields.io/badge/Docs-RubookOS_Wiki-57FF57?style=for-the-badge&logo=github)](https://github.com/redmitu/RubookOS/wiki)
 
-<br/>
-
-*One component at a time. Boot it. Test it. Publish it.*
+<sub>Based in Lviv, Ukraine · One component at a time: boot it, test it, ship it.</sub>
 
 </div>
 
 ---
 
-## 🔴 Now building: RubookOS
+## What I'm building
 
 <a href="https://github.com/redmitu/RubookOS">
-  <img src="https://raw.githubusercontent.com/redmitu/RubookOS/main/assets/logo.png" alt="RubookOS — ruby diamond on a CRT monitor" width="170" align="right" />
+  <img src="https://raw.githubusercontent.com/redmitu/RubookOS/main/assets/logo.png" alt="RubookOS logo" width="170" align="right" />
 </a>
 
-**[RubookOS](https://github.com/redmitu/RubookOS)** is my main project: an original operating system written from scratch in **C and x86 assembly**. No Linux, no BSD, no borrowed kernel — just GRUB, a custom kernel, and real hardware/VM boots.
+### [RubookOS](https://github.com/redmitu/RubookOS)
 
-**What works in 0.1.5 (real, tested):**
-- GRUB Multiboot2 boot → custom GDT / IDT / ISR+IRQ handling
+An original operating system written from scratch in **C and x86 assembly**.  
+No Linux. No BSD. No borrowed kernel — just GRUB, a custom kernel, and real hardware/VM boots.
+
+**Current release: 0.1.5 (real, tested)**
+- GRUB Multiboot2 boot with custom GDT / IDT / ISR + IRQ handling
 - 8259A PIC, 100 Hz PIT timer, PS/2 keyboard, VGA text console, COM1 serial
-- **PC speaker** driver with boot chime + `beep` / `tone <hz> <ms>` alert tones
-- Built-in shell: `help version uptime echo clear beep tone reboot shutdown`
-- QEMU + VMware bootable ISO, GitHub Actions build + boot/shell tests
+- PC speaker driver with boot chime and `beep` / `tone <hz> <ms>` commands
+- Built-in shell: `help`, `version`, `uptime`, `echo`, `clear`, `beep`, `tone`, `reboot`, `shutdown`
+- Bootable ISO for QEMU and VMware, with GitHub Actions build + boot/shell tests
 
-**Docs:** [Wiki](https://github.com/redmitu/RubookOS/wiki) · **Setup:** [VMware/QEMU/Hyper-V/VirtualBox](https://github.com/redmitu/RubookOS/wiki/Setup) · **Roadmap:** [x86_64 → desktop](https://github.com/redmitu/RubookOS/wiki/Roadmap)
+**Docs:** [Wiki](https://github.com/redmitu/RubookOS/wiki) · [Setup](https://github.com/redmitu/RubookOS/wiki/Setup) · [Roadmap](https://github.com/redmitu/RubookOS/wiki/Roadmap)
 
 <br clear="right"/>
 
@@ -47,43 +48,45 @@
 
 ---
 
-## 🗂️ Projects
+## Projects
 
 | Project | What it is | Status |
 |---|---|:---:|
-| **[RubookOS](https://github.com/redmitu/RubookOS)** | From-scratch OS (i386 → x86_64), Ruby & Book themed | 🟢 Active |
-| **[redmitugram-android](https://github.com/redmitu/redmitugram-android)** | Telegram Android fork with multi-server/self-hosted MTProto support | 🟡 Recent |
-| **[android_device_samsung_m12](https://github.com/redmitu/android_device_samsung_m12)** | Samsung M12 device tree / TWRP experiments | 📦 Archived |
-| **[hamtigram-desktop](https://github.com/redmitu/hamtigram-desktop)** | Open desktop client for HamtiGram (Windows/Linux) | 📦 Archived |
-| **[nordlydev.github.io](https://github.com/redmitu/nordlydev.github.io)** | Website project | 📦 Archived |
-| **[linux-fogorow](https://github.com/redmitu/linux-fogorow)** | Custom Linux kernel tree experiment (fogorow) | 📦 Archived |
-| **[VisionGas](https://github.com/redmitu/VisionGas)** | openSUSE-inspired creative desktop editor concept prototype | 📦 Archived |
-| **[TileForge](https://github.com/redmitu/TileForge)** | “Metro” tile/app builder prototype | 📦 Archived |
+| **[RubookOS](https://github.com/redmitu/RubookOS)** | From-scratch OS (i386 → x86_64), Ruby & Book themed | Active |
+| **[redmitugram-android](https://github.com/redmitu/redmitugram-android)** | Telegram for Android fork with multi-server/self-hosted MTProto support | Active |
+| **[hamtigram-desktop](https://github.com/redmitu/hamtigram-desktop)** | Open desktop client for HamtiGram (Windows/Linux) | Archived |
+| **[linux-fogorow](https://github.com/redmitu/linux-fogorow)** | Custom Linux kernel tree experiment (fogorow) | Archived |
+| **[android_device_samsung_m12](https://github.com/redmitu/android_device_samsung_m12)** | Samsung M12 device tree / TWRP experiments | Archived |
+| **[VisionGas](https://github.com/redmitu/VisionGas)** | openSUSE-inspired creative desktop editor concept prototype | Archived |
+| **[TileForge](https://github.com/redmitu/TileForge)** | "Metro" tile/app builder prototype | Archived |
+| **[nordlydev.github.io](https://github.com/redmitu/nordlydev.github.io)** | Small website project | Archived |
 
 <details>
-<summary><b>More experiments / older repos</b></summary>
+<summary><b>More experiments</b></summary>
 
 | Repo | Note | Status |
 |---|---|:---:|
-| [flow2api](https://github.com/redmitu/flow2api) | Fork / API experiment | 📦 Archived |
-| [kattmio](https://github.com/redmitu/kattmio) | Personal info page | 📦 Archived |
+| [flow2api](https://github.com/redmitu/flow2api) | Fork / API experiment | Archived |
+| [kattmio](https://github.com/redmitu/kattmio) | Personal info page | Archived |
 
 </details>
 
-> 🟢 active development · 🟡 recent activity · 📦 archived (paused/parked/prototype)
+> **Active** = currently being worked on. **Archived** = paused, prototype, or parked.
 
 ---
 
-## 🧰 Toolbox
+## Toolbox
 
 ```text
-Languages    C · x86 Assembly · Python · Shell · Java/Kotlin (Android) · Web
+Languages    C · x86 Assembly · Python · Shell · Java/Kotlin (Android) · HTML/CSS/JS
 OS dev       GRUB/Multiboot2 · GDT/IDT · PIC/PIT · PS/2 · VGA text · PC speaker · QEMU/GDB
 Build/CI     Make · GCC/LD · GitHub Actions · ISO/GRUB toolchain
 Platforms    Linux · VMware · QEMU · Android device trees / TWRP
 ```
 
-## 📊 Stats
+---
+
+## GitHub stats
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=redmitu&show_icons=true&theme=transparent&hide_border=true&title_color=EE2D5F&icon_color=57FF57&text_color=c9d1d9&ring_color=EE2D5F" alt="RedMitu GitHub stats" />
